@@ -1,0 +1,14 @@
+{
+  "Figure": {
+    "prefix": "fig",
+    "body": [
+      "\\begin{figure}[htbp]",
+      "  \\centering",
+      "  \\includegraphics[width=${1:0.8}\\linewidth]{$2}",
+      "  \\caption{$3}",
+      "\\end{figure}"
+    ],
+    "description": "図の環境"
+  }
+}
+
