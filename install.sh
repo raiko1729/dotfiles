@@ -9,6 +9,6 @@ ln -sf "$PWD/.bashrc" ~/.bashrc
 ln -sf "$PWD/.gitconfig" ~/.gitconfig
 ln -sf "$PWD/.latexmkrc" ~/.latexmkrc
 ln -sf "$PWD/.markdownlint.yaml" ~/.markdownlint.yaml
-ln -sf "$PWD/tokyonight_storm.omp.json" ~/.poshthemes/tokyonight_storm.omp.json
+ln -sf "$PWD/dracula-python.omp.json" ~/.poshthemes/dracula-python.omp.json
 
 echo "done"

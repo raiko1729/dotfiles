@@ -128,4 +128,4 @@ export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin
 export PATH=$PATH:$ANDROID_HOME/platform-tools
 source /opt/openfoam12/etc/bashrc
 export PATH=$PATH:/home/riko3/.local/bin
-eval "$(oh-my-posh init bash --config ~/.poshthemes/tokyonight_storm.omp.json)"
+eval "$(oh-my-posh init bash --config ~/.poshthemes/dracula-python.omp.json)"
